@@ -1,0 +1,41 @@
+# Compiled binaries and object files
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+
+# Go build cache and module cache
+.cache/
+go.work.sum
+go.sum # If not using Go modules or if you want to ignore changes to go.sum
+
+# Dependency management
+vendor/ # If using Go modules, this directory is usually managed by Go itself.
+        # If you're explicitly vendoring, you might want to include it.
+        # Otherwise, it's often ignored.
+
+# Editor and IDE specific files
+.idea/ # IntelliJ IDEA
+.vscode/ # VS Code
+*.sublime-project
+*.sublime-workspace
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+
+# Log files
+*.log
+
+# Test results
+*.test
+*.out
+
+# Environment variables
+.env
+.env.*
+
+# Other common ignored files
+*~
+.#*
+*.bak
+*.swp
